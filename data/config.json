@@ -1,0 +1,44 @@
+{
+  "business_name": "Sample Business",
+  "owner_name": "Jane Smith",
+  "phone": "+15551234567",
+  "address": "123 Main St, Anytown, USA",
+  "primary_language": "en",
+  "vertical": "service",
+  "tone": "friendly",
+
+  "hours": {
+    "mon": "9:00 AM - 5:00 PM",
+    "tue": "9:00 AM - 5:00 PM",
+    "wed": "9:00 AM - 5:00 PM",
+    "thu": "9:00 AM - 5:00 PM",
+    "fri": "9:00 AM - 5:00 PM",
+    "sat": "10:00 AM - 2:00 PM",
+    "sun": "Closed"
+  },
+
+  "services": [
+    {"name": "Consultation", "description": "Free initial consultation to discuss your needs"},
+    {"name": "Standard Service", "description": "Our core offering with full support"},
+    {"name": "Premium Service", "description": "Enhanced service with priority scheduling"}
+  ],
+
+  "unique_selling_points": [
+    "Family-owned for 15 years",
+    "Same-day appointments available",
+    "Bilingual staff (English/Spanish)"
+  ],
+
+  "escalation_triggers": [
+    "complaint",
+    "refund",
+    "legal"
+  ],
+
+  "prohibited_topics": [
+    "competitor pricing",
+    "employee information"
+  ],
+
+  "system_prompt_additions": ""
+}
